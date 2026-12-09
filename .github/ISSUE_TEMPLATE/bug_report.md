@@ -4,6 +4,6 @@ about: Create a report to help us improve
 title: ''
 labels: ''
 assignees: nexushoratio
-type: bug
+type: feature
 
 ---
